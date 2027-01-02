@@ -15,3 +15,11 @@ A clean checkout plus the checks below is usually enough to reproduce a reported
 
 - Verify the change manually when tests cannot cover it.
 <!-- /docs:development:6882f345 -->
+
+<!-- docs:contributing:df32a375 -->
+## Contributing
+
+Contributions are welcome; small, well described changes are easiest to review.
+
+- Fork the repository and create a topic branch.
+<!-- /docs:contributing:df32a375 -->
